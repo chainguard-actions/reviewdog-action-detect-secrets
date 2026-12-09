@@ -20,6 +20,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v0.31.3 | [`v0.31.3`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/tree/v0.31.3) | [`d4720f8`](https://github.com/reviewdog/action-detect-secrets/commit/d4720f862b52060d151f232944d0f6151eea9a9f) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/blob/v0.31.3/HARDENING.md) |
 | v0.31.4 | [`v0.31.4`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/tree/v0.31.4) | [`897d73f`](https://github.com/reviewdog/action-detect-secrets/commit/897d73f2f5ede591f16b90f8a4119e562f72563d) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/blob/v0.31.4/HARDENING.md) |
 | v0.32.0 | [`v0.32.0`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/tree/v0.32.0) | [`1939918`](https://github.com/reviewdog/action-detect-secrets/commit/1939918bdb67fa18bf7cb6e73af72e995f606f92) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/blob/v0.32.0/HARDENING.md) |
+| v0.32.1 | [`v0.32.1`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/tree/v0.32.1) | [`6fbf3b5`](https://github.com/reviewdog/action-detect-secrets/commit/6fbf3b5b805afaaf5f176714452e80dcaeca53da) | [`HARDENING.md`](https://github.com/chainguard-actions/reviewdog-action-detect-secrets/blob/v0.32.1/HARDENING.md) |
 
 ## Privacy
 
